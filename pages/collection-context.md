@@ -11,6 +11,7 @@ Here, we will briefly discuss the nature of this revival, and how this helps us 
 
 ## What's a revival?
 
+{% include feature/image.html objectid="/assets/img/WPApuppetry_handbook.jpg" %}
 ## 1920's puppetry, coming back to life
 
 ## 1930's WPA
