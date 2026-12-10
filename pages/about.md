@@ -27,7 +27,3 @@ We suggest editing your CSV using [LibreOffice](https://www.libreoffice.org/) Ca
 Describe your items in your copy of the template, following the [Metadata Guidelines]({{ '/metadata.html' | relative_url }}). 
 
 Once you have items added you can test your metadata by clicking the "Change the Metadata" button above.
-
-## Learn More
-
-
