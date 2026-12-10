@@ -11,7 +11,7 @@ Here, we will briefly discuss the nature of this revival, and how this helps us 
 
 ## What's a revival?
 
-{% include feature/image.html objectid="/assets/img/WPApuppetry_handbook.jpg" %}
+{% include feature/image.html objectid="/assets/img/WPApuppetry_handbook.jpg" width="50" alt="A page from the Puppet Center's Handbook describing the nature of the puppetry revival" caption="The authors of the New York WPA Puppet Center provide their view on the nature of the early 20th century puppetry revival" link="https://kathruth.github.io/puppetry-revival/item.html?id=prds_0027" %}
 ## 1920's puppetry, coming back to life
 
 ## 1930's WPA
