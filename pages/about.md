@@ -18,4 +18,4 @@ This digital collection includes images and textual resources related to puppetr
 
 To see the metadata decisions made and the standards followed for this project, refer to the MAP below:
 
-{% include objectid="/assets/MAP - Sheet1.pdf" %}
+{% include objectid="/assets/MAP.pdf" %}
