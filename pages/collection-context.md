@@ -15,6 +15,8 @@ Amidst industrial revolutions and the fluid or patchy changes in what constitute
 In the early 20th century, prior to the socio-economic relief programs of the Works Projects Administration, puppetry had been acknowledged as undergoing such a 'revival'.
 
 {% include feature/image.html objectid="/assets/img/WPApuppetry_handbook.jpg" width="50" align="right" alt="A page from the Puppet Center's Handbook describing the nature of the puppetry revival" caption="The authors of the New York WPA Puppet Center provide their view on the nature of the early 20th century puppetry revival" link="https://kathruth.github.io/puppetry-revival/item.html?id=prds_0027" %}
-## 1920's puppetry, coming back to life
+## 1910-1920's puppetry, coming back to life
+
+
 
 ## 1930's WPA
