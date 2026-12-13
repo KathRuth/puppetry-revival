@@ -17,6 +17,4 @@ As a heritage institution with the largest museum collection in the world, the S
 The Public Domain Review has covered many public domain collections pertaining to puppetry, including their publication of images from [*A Book of Marionettes* (1920)](https://publicdomainreview.org/collection/book-of-marionettes/) hosted by the Internet Archive.
 
 ## New York Public Library for the Performing Arts
-
-
-
+The NYPL system has many resources available for research including texts produced during this period of revival. The [Library for the Performing Arts](https://www.nypl.org/locations/lpa/research), in particular, proved invaluable for finding, engaging, and reproducing the Puppet Center materials found within this collection.
