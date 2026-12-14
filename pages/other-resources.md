@@ -18,3 +18,5 @@ The Public Domain Review has covered many public domain collections pertaining t
 
 ## New York Public Library for the Performing Arts
 The NYPL system has many resources available for research including texts produced during this period of revival. The [Library for the Performing Arts](https://www.nypl.org/locations/lpa/research), in particular, proved invaluable for finding, engaging, and reproducing the Puppet Center materials found within this collection.
+
+{% include feature/image.html objectid="/assets/img/Tony-Sarg_Epilogue.jpg" width="100" link"https://kathruth.github.io/puppetry-revival/item.html?id=prds_0034" caption="One of Tony Sarg's illustrations for *Epilogue of a Puppet Show*" %}
